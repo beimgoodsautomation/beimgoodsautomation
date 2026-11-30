@@ -4,6 +4,7 @@ Brought to you by [Beim Goods](https://beimgoods.com/)
 
 ### Latest posts/news/updates
 <!-- BLOG-POST-LIST:START -->
+<img src="assets/beimgoods-purplegem-emoji.png" width="16" height="16" alt=""> [How to Connect Kick Chat to An Automatic Chat Reader](https://beimgoods.com/blog/kick-chat-reader-automatic/)<br>
 <img src="assets/beimgoods-purplegem-emoji.png" width="16" height="16" alt=""> [I Teach Online Art Lessons And Cannot Pay Attention to Chat, What Do I Do?](https://beimgoods.com/blog/online-art-lesson-chat-tts/)<br>
 <img src="assets/beimgoods-purplegem-emoji.png" width="16" height="16" alt=""> [Twitch Chat TTS not working. This Might Be The Cause](https://beimgoods.com/blog/twitch-popout-chat-tts-troubleshooting-beimgoods/)<br>
 <img src="assets/beimgoods-purplegem-emoji.png" width="16" height="16" alt=""> [Common Chat TTS Troubleshooting Questions Answered](https://beimgoods.com/blog/troubleshooting-beimgoods-chat-tts/)<br>
@@ -13,6 +14,5 @@ Brought to you by [Beim Goods](https://beimgoods.com/)
 <img src="assets/beimgoods-purplegem-emoji.png" width="16" height="16" alt=""> [Announcement: Beim Goods has a Discord server!](https://beimgoods.com/blog/discord-beim-goods-livestream-public-server/)<br>
 <img src="assets/beimgoods-purplegem-emoji.png" width="16" height="16" alt=""> [Black Friday Gift Idea for Office Workers](https://beimgoods.com/blog/black-friday-gift-idea-stream-chat-tts-beim-goods/)<br>
 <img src="assets/beimgoods-purplegem-emoji.png" width="16" height="16" alt=""> [How to Moderate a Poshmark Live Show Without a Human? Use Beim Goods Livestream Chat TTS](https://beimgoods.com/blog/poshmark-live-chat-tts-beim-goods/)<br>
-<img src="assets/beimgoods-purplegem-emoji.png" width="16" height="16" alt=""> [How Do I Filter Noisy Live Stream Chats? Beim Goods Live Stream Chat TTS Filters Spamming Chats Automatically](https://beimgoods.com/blog/live-stream-chat-filter-beim-goods-tts/)<br>
 
 <!-- BLOG-POST-LIST:END -->
